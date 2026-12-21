@@ -1,0 +1,166 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="uc09-activity" name="UC-09 - ثبت امانت کتاب">
+    <mxGraphModel dx="2696" dy="1710" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="2020" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="back" parent="1" style="rounded=0;fillColor=#F5F8FC;strokeColor=none;locked=1;" value="" vertex="1">
+          <mxGeometry height="2020" width="2200" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=38;fontStyle=1;fontFamily=Noto Sans Arabic;fontColor=#14283E;strokeColor=none;fillColor=none;" value="نمودار فعالیت ثبت امانت کتاب" vertex="1">
+          <mxGeometry height="75" width="1700" x="250" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;whiteSpace=wrap;align=center;fontSize=18;fontFamily=Noto Sans Arabic;fontColor=#5C6E80;strokeColor=none;fillColor=none;" value="فرایند ثبت امانت در سامانه کتابخانه با یازده کنش و دو تصمیم" vertex="1">
+          <mxGeometry height="46" width="1660" x="270" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-left" parent="1" style="rounded=1;arcSize=10;fillColor=#F1F7FF;strokeColor=#D7E1EC;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="1784" width="940" x="90" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-right" parent="1" style="rounded=1;arcSize=10;fillColor=#F8FBFF;strokeColor=#D7E1EC;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="1784" width="1080" x="1030" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-head-left" parent="1" style="rounded=0;fillColor=#DDEBFB;strokeColor=none;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;fontFamily=Noto Sans Arabic;fontColor=#14283E;" value="مسئول کتابخانه" vertex="1">
+          <mxGeometry height="70" width="938" x="91" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-head-right" parent="1" style="rounded=0;fillColor=#DCF4F0;strokeColor=none;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;fontFamily=Noto Sans Arabic;fontColor=#14283E;" value="سامانه" vertex="1">
+          <mxGeometry height="70" width="1078" x="1031" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="node-start" parent="1" style="ellipse;fillColor=#263B50;strokeColor=#263B50;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="46" width="46" x="537" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="node-A01" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#E9F1FC;strokeColor=#5686BD;strokeWidth=3;fontColor=#14283E;fontFamily=Noto Sans Arabic;fontSize=21;spacingTop=4;" value="&lt;div style=&quot;font-size:20px;direction:rtl&quot;&gt;جست‌وجوی دانشجو&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#687b8f&quot;&gt;A-01&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="420" x="350" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="node-A02" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#E9F1FC;strokeColor=#5686BD;strokeWidth=3;fontColor=#14283E;fontFamily=Noto Sans Arabic;fontSize=21;spacingTop=4;" value="&lt;div style=&quot;font-size:20px;direction:rtl&quot;&gt;انتخاب دانشجو&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#687b8f&quot;&gt;A-02&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="420" x="350" y="499" as="geometry" />
+        </mxCell>
+        <mxCell id="node-A03" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#E9F1FC;strokeColor=#5686BD;strokeWidth=3;fontColor=#14283E;fontFamily=Noto Sans Arabic;fontSize=21;spacingTop=4;" value="&lt;div style=&quot;font-size:20px;direction:rtl&quot;&gt;جست‌وجوی کتاب&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#687b8f&quot;&gt;A-03&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="420" x="350" y="613" as="geometry" />
+        </mxCell>
+        <mxCell id="node-A04" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#E9F1FC;strokeColor=#5686BD;strokeWidth=3;fontColor=#14283E;fontFamily=Noto Sans Arabic;fontSize=21;spacingTop=4;" value="&lt;div style=&quot;font-size:20px;direction:rtl&quot;&gt;انتخاب کتاب&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#687b8f&quot;&gt;A-04&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="420" x="350" y="727" as="geometry" />
+        </mxCell>
+        <mxCell id="node-A05" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#E8F7F1;strokeColor=#4B9D89;strokeWidth=3;fontColor=#14283E;fontFamily=Noto Sans Arabic;fontSize=21;spacingTop=4;" value="&lt;div style=&quot;font-size:20px;direction:rtl&quot;&gt;بررسی موجودی آزاد&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#687b8f&quot;&gt;A-05&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="430" x="1235" y="832" as="geometry" />
+        </mxCell>
+        <mxCell id="node-D1" parent="1" style="rhombus;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#FFF5D9;strokeColor=#C38B32;strokeWidth=3;fontSize=16;fontStyle=1;fontColor=#14283E;fontFamily=Noto Sans Arabic;spacing=16;" value="آیا نسخه آزاد موجود است؟" vertex="1">
+          <mxGeometry height="132" width="330" x="1285" y="933" as="geometry" />
+        </mxCell>
+        <mxCell id="node-A06" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#FFF0EB;strokeColor=#D28268;strokeWidth=3;fontColor=#14283E;fontFamily=Noto Sans Arabic;fontSize=21;spacingTop=4;" value="&lt;div style=&quot;font-size:20px;direction:rtl&quot;&gt;نمایش پیام نبود موجودی&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#687b8f&quot;&gt;A-06&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="390" x="1635" y="1079.5" as="geometry" />
+        </mxCell>
+        <mxCell id="node-A07" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#E9F1FC;strokeColor=#5686BD;strokeWidth=3;fontColor=#14283E;fontFamily=Noto Sans Arabic;fontSize=21;spacingTop=4;" value="&lt;div style=&quot;font-size:20px;direction:rtl&quot;&gt;ثبت تاریخ تحویل و موعد بازگشت&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#687b8f&quot;&gt;A-07&lt;/div&gt;" vertex="1">
+          <mxGeometry height="77" width="480" x="320" y="1128.5" as="geometry" />
+        </mxCell>
+        <mxCell id="node-D2" parent="1" style="rhombus;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#FFF5D9;strokeColor=#C38B32;strokeWidth=3;fontSize=16;fontStyle=1;fontColor=#14283E;fontFamily=Noto Sans Arabic;spacing=16;" value="آیا تاریخ بازگشت معتبر است؟" vertex="1">
+          <mxGeometry height="132" width="330" x="1285" y="1212" as="geometry" />
+        </mxCell>
+        <mxCell id="node-A08" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#FFF0EB;strokeColor=#D28268;strokeWidth=3;fontColor=#14283E;fontFamily=Noto Sans Arabic;fontSize=21;spacingTop=4;" value="&lt;div style=&quot;font-size:20px;direction:rtl&quot;&gt;نمایش پیام خطای تاریخ&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#687b8f&quot;&gt;A-08&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="390" x="1635" y="1363.5" as="geometry" />
+        </mxCell>
+        <mxCell id="node-A09" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#E8F7F1;strokeColor=#4B9D89;strokeWidth=3;fontColor=#14283E;fontFamily=Noto Sans Arabic;fontSize=21;spacingTop=4;" value="&lt;div style=&quot;font-size:20px;direction:rtl&quot;&gt;ذخیره اطلاعات امانت&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#687b8f&quot;&gt;A-09&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="430" x="1235" y="1418" as="geometry" />
+        </mxCell>
+        <mxCell id="node-A10" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#E8F7F1;strokeColor=#4B9D89;strokeWidth=3;fontColor=#14283E;fontFamily=Noto Sans Arabic;fontSize=21;spacingTop=4;" value="&lt;div style=&quot;font-size:20px;direction:rtl&quot;&gt;کاهش موجودی آزاد&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#687b8f&quot;&gt;A-10&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="430" x="1235" y="1534" as="geometry" />
+        </mxCell>
+        <mxCell id="node-A11" parent="1" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#E8F7F1;strokeColor=#4B9D89;strokeWidth=3;fontColor=#14283E;fontFamily=Noto Sans Arabic;fontSize=21;spacingTop=4;" value="&lt;div style=&quot;font-size:20px;direction:rtl&quot;&gt;نمایش پیام موفقیت&lt;/div&gt;&lt;div style=&quot;font-size:12px;color:#687b8f&quot;&gt;A-11&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="430" x="1235" y="1650" as="geometry" />
+        </mxCell>
+        <mxCell id="node-M1" parent="1" style="rhombus;fillColor=#FFF5D9;strokeColor=#C38B32;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="1420" y="1794" as="geometry" />
+        </mxCell>
+        <mxCell id="node-endouter" parent="1" style="ellipse;fillColor=#FFFFFF;strokeColor=#263B50;strokeWidth=5;" value="" vertex="1">
+          <mxGeometry height="56" width="56" x="1422" y="1904" as="geometry" />
+        </mxCell>
+        <mxCell id="node-endinner" parent="1" style="ellipse;fillColor=#263B50;strokeColor=#263B50;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="1436" y="1918" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-01" edge="1" parent="1" source="node-start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;" target="node-A01" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-02" edge="1" parent="1" source="node-A01" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;" target="node-A02" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-03" edge="1" parent="1" source="node-A02" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;" target="node-A03" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-04" edge="1" parent="1" source="node-A03" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;" target="node-A04" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-05" edge="1" parent="1" source="node-A04" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;" target="node-A05" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="975" y="763" />
+              <mxPoint x="975" y="868" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-06" edge="1" parent="1" source="node-A05" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;" target="node-D1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-07" edge="1" parent="1" source="node-D1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;fontSize=19;fontStyle=1;fontFamily=Noto Sans Arabic;fontColor=#14283E;labelBackgroundColor=#FFFFFF;" target="node-A06" value="خیر">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1830" y="999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-08" edge="1" parent="1" source="node-D1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;fontSize=19;fontStyle=1;fontFamily=Noto Sans Arabic;fontColor=#14283E;labelBackgroundColor=#FFFFFF;" target="node-A07" value="بله">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-09" edge="1" parent="1" source="node-A07" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;" target="node-D2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="1167" />
+              <mxPoint x="1040" y="1278" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-10" edge="1" parent="1" source="node-D2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;fontSize=19;fontStyle=1;fontFamily=Noto Sans Arabic;fontColor=#14283E;labelBackgroundColor=#FFFFFF;" target="node-A08" value="خیر">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1830" y="1278" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-11" edge="1" parent="1" source="node-D2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;fontSize=19;fontStyle=1;fontFamily=Noto Sans Arabic;fontColor=#14283E;labelBackgroundColor=#FFFFFF;" target="node-A09" value="بله">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-12" edge="1" parent="1" source="node-A09" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;" target="node-A10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-13" edge="1" parent="1" source="node-A10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;" target="node-A11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-14" edge="1" parent="1" source="node-A11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;" target="node-M1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-15" edge="1" parent="1" source="node-A06" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;" target="node-M1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2090" y="1117" />
+              <mxPoint x="2090" y="1824" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-16" edge="1" parent="1" source="node-A08" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;" target="node-M1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2055" y="1401" />
+              <mxPoint x="2055" y="1780" />
+              <mxPoint x="1490" y="1780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-17" edge="1" parent="1" source="node-M1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#567086;strokeWidth=3;jettySize=auto;orthogonalLoop=1;" target="node-endouter" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
