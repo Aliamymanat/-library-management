@@ -1,0 +1,340 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-21T00:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="DomainModel-UC09" name="Domain Model">
+    <mxGraphModel dx="1500" dy="980" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1280" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bg" value="" style="rounded=0;strokeColor=none;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="0" y="0" width="1900" height="1280" />
+        </mxCell>
+        <mxCell id="bar" value="" style="rounded=0;strokeColor=none;fillColor=#375B88;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="0" y="0" width="1900" height="14" />
+        </mxCell>
+        <mxCell id="title" value="مدل مفهومی دامنه | مدیریت امانت کتابخانه" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#19395E;fontSize=35;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="100" y="36" width="1700" height="64" />
+        </mxCell>
+        <mxCell id="subtitle" value="Domain Model — بر مبنای UC-09، UC-10 و مستندات نیازمندی‌ها" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#667790;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="100" y="102" width="1700" height="50" />
+        </mxCell>
+        <mxCell id="separator" value="" style="strokeColor=none;fillColor=#DFE7F3;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="100" y="158" width="1700" height="2" />
+        </mxCell>
+        <mxCell id="C-01" value="" style="group;html=1;container=1;collapsible=0;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="760" y="235" width="390" height="220" />
+        </mxCell>
+        <mxCell id="C-01-box" value="" style="rounded=1;arcSize=8;strokeColor=#3F77B6;strokeWidth=2;fillColor=#EDF6FF;" vertex="1" parent="C-01">
+          <mxGeometry as="geometry" x="0" y="0" width="390" height="220" />
+        </mxCell>
+        <mxCell id="C-01-head" value="" style="rounded=1;arcSize=9;strokeColor=none;fillColor=#DBEDFF;" vertex="1" parent="C-01">
+          <mxGeometry as="geometry" x="2" y="2" width="386" height="69" />
+        </mxCell>
+        <mxCell id="C-01-rule" value="" style="rounded=0;strokeColor=none;fillColor=#BCD4F3;" vertex="1" parent="C-01">
+          <mxGeometry as="geometry" x="2" y="72" width="386" height="2" />
+        </mxCell>
+        <mxCell id="C-01-title" value="کتاب | Book" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#163D68;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-01">
+          <mxGeometry as="geometry" x="10" y="10" width="370" height="35" />
+        </mxCell>
+        <mxCell id="C-01-id" value="C-01 — اصلی" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#3F77B6;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-01">
+          <mxGeometry as="geometry" x="10" y="42" width="370" height="28" />
+        </mxCell>
+        <mxCell id="C-01-attr-0" value="• عنوان کتاب" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-01">
+          <mxGeometry as="geometry" x="15" y="86" width="360" height="26" />
+        </mxCell>
+        <mxCell id="C-01-attr-1" value="• شابک (ISBN)" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-01">
+          <mxGeometry as="geometry" x="15" y="113" width="360" height="26" />
+        </mxCell>
+        <mxCell id="C-01-attr-2" value="• تعداد کل نسخه‌ها" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-01">
+          <mxGeometry as="geometry" x="15" y="140" width="360" height="26" />
+        </mxCell>
+        <mxCell id="C-01-attr-3" value="• تعداد نسخه‌های آزاد" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-01">
+          <mxGeometry as="geometry" x="15" y="167" width="360" height="26" />
+        </mxCell>
+        <mxCell id="C-02" value="" style="group;html=1;container=1;collapsible=0;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="130" y="655" width="390" height="210" />
+        </mxCell>
+        <mxCell id="C-02-box" value="" style="rounded=1;arcSize=8;strokeColor=#3F77B6;strokeWidth=2;fillColor=#EDF6FF;" vertex="1" parent="C-02">
+          <mxGeometry as="geometry" x="0" y="0" width="390" height="210" />
+        </mxCell>
+        <mxCell id="C-02-head" value="" style="rounded=1;arcSize=9;strokeColor=none;fillColor=#DBEDFF;" vertex="1" parent="C-02">
+          <mxGeometry as="geometry" x="2" y="2" width="386" height="69" />
+        </mxCell>
+        <mxCell id="C-02-rule" value="" style="rounded=0;strokeColor=none;fillColor=#BCD4F3;" vertex="1" parent="C-02">
+          <mxGeometry as="geometry" x="2" y="72" width="386" height="2" />
+        </mxCell>
+        <mxCell id="C-02-title" value="دانشجو | Student" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#163D68;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-02">
+          <mxGeometry as="geometry" x="10" y="10" width="370" height="35" />
+        </mxCell>
+        <mxCell id="C-02-id" value="C-02 — اصلی" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#3F77B6;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-02">
+          <mxGeometry as="geometry" x="10" y="42" width="370" height="28" />
+        </mxCell>
+        <mxCell id="C-02-attr-0" value="• شماره دانشجویی" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-02">
+          <mxGeometry as="geometry" x="15" y="86" width="360" height="26" />
+        </mxCell>
+        <mxCell id="C-02-attr-1" value="• نام دانشجو" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-02">
+          <mxGeometry as="geometry" x="15" y="113" width="360" height="26" />
+        </mxCell>
+        <mxCell id="C-03" value="" style="group;html=1;container=1;collapsible=0;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="760" y="655" width="390" height="220" />
+        </mxCell>
+        <mxCell id="C-03-box" value="" style="rounded=1;arcSize=8;strokeColor=#3F77B6;strokeWidth=2;fillColor=#EDF6FF;" vertex="1" parent="C-03">
+          <mxGeometry as="geometry" x="0" y="0" width="390" height="220" />
+        </mxCell>
+        <mxCell id="C-03-head" value="" style="rounded=1;arcSize=9;strokeColor=none;fillColor=#DBEDFF;" vertex="1" parent="C-03">
+          <mxGeometry as="geometry" x="2" y="2" width="386" height="69" />
+        </mxCell>
+        <mxCell id="C-03-rule" value="" style="rounded=0;strokeColor=none;fillColor=#BCD4F3;" vertex="1" parent="C-03">
+          <mxGeometry as="geometry" x="2" y="72" width="386" height="2" />
+        </mxCell>
+        <mxCell id="C-03-title" value="امانت | Loan" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#163D68;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-03">
+          <mxGeometry as="geometry" x="10" y="10" width="370" height="35" />
+        </mxCell>
+        <mxCell id="C-03-id" value="C-03 — اصلی" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#3F77B6;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-03">
+          <mxGeometry as="geometry" x="10" y="42" width="370" height="28" />
+        </mxCell>
+        <mxCell id="C-03-attr-0" value="• تاریخ تحویل" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-03">
+          <mxGeometry as="geometry" x="15" y="86" width="360" height="26" />
+        </mxCell>
+        <mxCell id="C-03-attr-1" value="• مهلت بازگشت" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-03">
+          <mxGeometry as="geometry" x="15" y="113" width="360" height="26" />
+        </mxCell>
+        <mxCell id="C-03-attr-2" value="• تاریخ بازگشت (اختیاری)" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-03">
+          <mxGeometry as="geometry" x="15" y="140" width="360" height="26" />
+        </mxCell>
+        <mxCell id="C-03-attr-3" value="• وضعیت امانت" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-03">
+          <mxGeometry as="geometry" x="15" y="167" width="360" height="26" />
+        </mxCell>
+        <mxCell id="C-04" value="" style="group;html=1;container=1;collapsible=0;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="130" y="985" width="390" height="175" />
+        </mxCell>
+        <mxCell id="C-04-box" value="" style="rounded=1;arcSize=8;strokeColor=#7A8CA7;strokeWidth=2;fillColor=#F5F7FB;" vertex="1" parent="C-04">
+          <mxGeometry as="geometry" x="0" y="0" width="390" height="175" />
+        </mxCell>
+        <mxCell id="C-04-head" value="" style="rounded=1;arcSize=9;strokeColor=none;fillColor=#E9ECF3;" vertex="1" parent="C-04">
+          <mxGeometry as="geometry" x="2" y="2" width="386" height="69" />
+        </mxCell>
+        <mxCell id="C-04-rule" value="" style="rounded=0;strokeColor=none;fillColor=#DEE4EF;" vertex="1" parent="C-04">
+          <mxGeometry as="geometry" x="2" y="72" width="386" height="2" />
+        </mxCell>
+        <mxCell id="C-04-title" value="مسئول کتابخانه | Librarian" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#36465F;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-04">
+          <mxGeometry as="geometry" x="10" y="10" width="370" height="35" />
+        </mxCell>
+        <mxCell id="C-04-id" value="C-04 — قابل بازبینی" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#7A8CA7;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-04">
+          <mxGeometry as="geometry" x="10" y="42" width="370" height="28" />
+        </mxCell>
+        <mxCell id="C-04-attr-0" value="• نام (در صورت نگهداری اطلاعات مسئول)" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-04">
+          <mxGeometry as="geometry" x="15" y="86" width="360" height="26" />
+        </mxCell>
+        <mxCell id="C-05" value="" style="group;html=1;container=1;collapsible=0;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1390" y="190" width="380" height="170" />
+        </mxCell>
+        <mxCell id="C-05-box" value="" style="rounded=1;arcSize=8;strokeColor=#7A8CA7;strokeWidth=2;fillColor=#F5F7FB;" vertex="1" parent="C-05">
+          <mxGeometry as="geometry" x="0" y="0" width="380" height="170" />
+        </mxCell>
+        <mxCell id="C-05-head" value="" style="rounded=1;arcSize=9;strokeColor=none;fillColor=#E9ECF3;" vertex="1" parent="C-05">
+          <mxGeometry as="geometry" x="2" y="2" width="376" height="69" />
+        </mxCell>
+        <mxCell id="C-05-rule" value="" style="rounded=0;strokeColor=none;fillColor=#DEE4EF;" vertex="1" parent="C-05">
+          <mxGeometry as="geometry" x="2" y="72" width="376" height="2" />
+        </mxCell>
+        <mxCell id="C-05-title" value="نویسنده | Author" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#36465F;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-05">
+          <mxGeometry as="geometry" x="10" y="10" width="360" height="35" />
+        </mxCell>
+        <mxCell id="C-05-id" value="C-05 — قابل بازبینی" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#7A8CA7;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-05">
+          <mxGeometry as="geometry" x="10" y="42" width="360" height="28" />
+        </mxCell>
+        <mxCell id="C-05-attr-0" value="• نام نویسنده" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-05">
+          <mxGeometry as="geometry" x="15" y="86" width="350" height="26" />
+        </mxCell>
+        <mxCell id="C-06" value="" style="group;html=1;container=1;collapsible=0;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1390" y="445" width="380" height="170" />
+        </mxCell>
+        <mxCell id="C-06-box" value="" style="rounded=1;arcSize=8;strokeColor=#7A8CA7;strokeWidth=2;fillColor=#F5F7FB;" vertex="1" parent="C-06">
+          <mxGeometry as="geometry" x="0" y="0" width="380" height="170" />
+        </mxCell>
+        <mxCell id="C-06-head" value="" style="rounded=1;arcSize=9;strokeColor=none;fillColor=#E9ECF3;" vertex="1" parent="C-06">
+          <mxGeometry as="geometry" x="2" y="2" width="376" height="69" />
+        </mxCell>
+        <mxCell id="C-06-rule" value="" style="rounded=0;strokeColor=none;fillColor=#DEE4EF;" vertex="1" parent="C-06">
+          <mxGeometry as="geometry" x="2" y="72" width="376" height="2" />
+        </mxCell>
+        <mxCell id="C-06-title" value="ناشر | Publisher" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#36465F;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-06">
+          <mxGeometry as="geometry" x="10" y="10" width="360" height="35" />
+        </mxCell>
+        <mxCell id="C-06-id" value="C-06 — قابل بازبینی" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#7A8CA7;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-06">
+          <mxGeometry as="geometry" x="10" y="42" width="360" height="28" />
+        </mxCell>
+        <mxCell id="C-06-attr-0" value="• نام ناشر" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-06">
+          <mxGeometry as="geometry" x="15" y="86" width="350" height="26" />
+        </mxCell>
+        <mxCell id="C-07" value="" style="group;html=1;container=1;collapsible=0;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="760" y="985" width="390" height="180" />
+        </mxCell>
+        <mxCell id="C-07-box" value="" style="rounded=1;arcSize=8;strokeColor=#C99A53;strokeWidth=2;fillColor=#FFF8EE;dashed=1;dashPattern=8 6;" vertex="1" parent="C-07">
+          <mxGeometry as="geometry" x="0" y="0" width="390" height="180" />
+        </mxCell>
+        <mxCell id="C-07-head" value="" style="rounded=1;arcSize=9;strokeColor=none;fillColor=#FFF0D7;" vertex="1" parent="C-07">
+          <mxGeometry as="geometry" x="2" y="2" width="386" height="69" />
+        </mxCell>
+        <mxCell id="C-07-rule" value="" style="rounded=0;strokeColor=none;fillColor=#E8CFAB;" vertex="1" parent="C-07">
+          <mxGeometry as="geometry" x="2" y="72" width="386" height="2" />
+        </mxCell>
+        <mxCell id="C-07-title" value="نسخه فیزیکی کتاب | BookCopy" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#7A5726;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-07">
+          <mxGeometry as="geometry" x="10" y="10" width="370" height="35" />
+        </mxCell>
+        <mxCell id="C-07-id" value="C-07 — نیازمند تأیید" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#C99A53;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-07">
+          <mxGeometry as="geometry" x="10" y="42" width="370" height="28" />
+        </mxCell>
+        <mxCell id="C-07-attr-0" value="• شناسه نسخه (پیشنهادی)" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-07">
+          <mxGeometry as="geometry" x="15" y="86" width="360" height="26" />
+        </mxCell>
+        <mxCell id="C-07-attr-1" value="• وضعیت نسخه (پیشنهادی)" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-07">
+          <mxGeometry as="geometry" x="15" y="113" width="360" height="26" />
+        </mxCell>
+        <mxCell id="C-08" value="" style="group;html=1;container=1;collapsible=0;connectable=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1390" y="750" width="380" height="170" />
+        </mxCell>
+        <mxCell id="C-08-box" value="" style="rounded=1;arcSize=8;strokeColor=#C99A53;strokeWidth=2;fillColor=#FFF8EE;dashed=1;dashPattern=8 6;" vertex="1" parent="C-08">
+          <mxGeometry as="geometry" x="0" y="0" width="380" height="170" />
+        </mxCell>
+        <mxCell id="C-08-head" value="" style="rounded=1;arcSize=9;strokeColor=none;fillColor=#FFF0D7;" vertex="1" parent="C-08">
+          <mxGeometry as="geometry" x="2" y="2" width="376" height="69" />
+        </mxCell>
+        <mxCell id="C-08-rule" value="" style="rounded=0;strokeColor=none;fillColor=#E8CFAB;" vertex="1" parent="C-08">
+          <mxGeometry as="geometry" x="2" y="72" width="376" height="2" />
+        </mxCell>
+        <mxCell id="C-08-title" value="دسته‌بندی | Category" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#7A5726;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-08">
+          <mxGeometry as="geometry" x="10" y="10" width="360" height="35" />
+        </mxCell>
+        <mxCell id="C-08-id" value="C-08 — نیازمند تأیید" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#C99A53;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-08">
+          <mxGeometry as="geometry" x="10" y="42" width="360" height="28" />
+        </mxCell>
+        <mxCell id="C-08-attr-0" value="• نام دسته‌بندی (اختیاری)" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#35445C;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="C-08">
+          <mxGeometry as="geometry" x="15" y="86" width="350" height="26" />
+        </mxCell>
+        <mxCell id="E-01" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;strokeColor=#64748B;strokeWidth=2.5;endArrow=open;endFill=0;endSize=10;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="C-03" target="C-01">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E-01-label" value="مربوط به کتاب" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#465B75;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="935" y="529" width="230" height="36" />
+        </mxCell>
+        <mxCell id="E-01-mult-0" value="0..*" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#355373;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="958" y="605" width="74" height="31" />
+        </mxCell>
+        <mxCell id="E-01-mult-1" value="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#355373;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="958" y="451" width="74" height="31" />
+        </mxCell>
+        <mxCell id="E-02" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;strokeColor=#64748B;strokeWidth=2.5;endArrow=open;endFill=0;endSize=10;jettySize=auto;orthogonalLoop=1;exitX=0;exitY=0.455;exitDx=0;exitDy=0;entryX=1;entryY=0.476;entryDx=0;entryDy=0;" edge="1" parent="1" source="C-03" target="C-02">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E-02-label" value="متعلق به دانشجو" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#465B75;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="535" y="685" width="230" height="36" />
+        </mxCell>
+        <mxCell id="E-02-mult-0" value="0..*" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#355373;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="692" y="764" width="74" height="31" />
+        </mxCell>
+        <mxCell id="E-02-mult-1" value="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#355373;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="513" y="764" width="74" height="31" />
+        </mxCell>
+        <mxCell id="E-03" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;strokeColor=#8797AE;strokeWidth=2.5;endArrow=open;endFill=0;endSize=10;jettySize=auto;orthogonalLoop=1;exitX=1;exitY=0.305;exitDx=0;exitDy=0;entryX=0;entryY=0.488;entryDx=0;entryDy=0;" edge="1" parent="1" source="C-01" target="C-05">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1260" y="302" />
+              <mxPoint x="1260" y="273" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E-03-label" value="نوشتهٔ" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#465B75;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1165" y="209" width="230" height="36" />
+        </mxCell>
+        <mxCell id="E-03-mult-0" value="0..*" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#355373;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1148" y="259" width="74" height="31" />
+        </mxCell>
+        <mxCell id="E-03-mult-1" value="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#355373;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1328" y="226" width="74" height="31" />
+        </mxCell>
+        <mxCell id="E-04" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;strokeColor=#8797AE;strokeWidth=2.5;endArrow=open;endFill=0;endSize=10;jettySize=auto;orthogonalLoop=1;exitX=1;exitY=0.713;exitDx=0;exitDy=0;entryX=0;entryY=0.482;entryDx=0;entryDy=0;" edge="1" parent="1" source="C-01" target="C-06">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1250" y="392" />
+              <mxPoint x="1250" y="527" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E-04-label" value="منتشرشده توسط" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#465B75;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1160" y="440" width="230" height="36" />
+        </mxCell>
+        <mxCell id="E-04-mult-0" value="0..*" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#355373;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1153" y="348" width="74" height="31" />
+        </mxCell>
+        <mxCell id="E-04-mult-1" value="0..1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#355373;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1323" y="483" width="74" height="31" />
+        </mxCell>
+        <mxCell id="E-05" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;strokeColor=#C29A5C;strokeWidth=2.5;endArrow=open;endFill=0;endSize=10;jettySize=auto;orthogonalLoop=1;exitX=1;exitY=0.9;exitDx=0;exitDy=0;entryX=0;entryY=0.541;entryDx=0;entryDy=0;dashed=1;dashPattern=9 7;" edge="1" parent="1" source="C-01" target="C-08">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1330" y="433" />
+              <mxPoint x="1330" y="842" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E-05-label" value="دسته‌بندی می‌شود در" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#9D753B;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1230" y="673" width="230" height="36" />
+        </mxCell>
+        <mxCell id="E-05-mult-0" value="0..*" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#9D753B;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1153" y="391" width="74" height="31" />
+        </mxCell>
+        <mxCell id="E-05-mult-1" value="0..1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#9D753B;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1323" y="800" width="74" height="31" />
+        </mxCell>
+        <mxCell id="E-06" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;strokeColor=#C29A5C;strokeWidth=2.5;endArrow=open;endFill=0;endSize=10;jettySize=auto;orthogonalLoop=1;exitX=0.82;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.528;entryDx=0;entryDy=0;dashed=1;dashPattern=9 7;" edge="1" parent="1" source="C-01" target="C-07">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1225" y="455" />
+              <mxPoint x="1225" y="1080" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E-06-label" value="دارای نسخه" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#9D753B;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1120" y="925" width="230" height="36" />
+        </mxCell>
+        <mxCell id="E-06-mult-0" value="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#9D753B;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1078" y="452" width="74" height="31" />
+        </mxCell>
+        <mxCell id="E-06-mult-1" value="0..*" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#9D753B;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1150" y="1033" width="74" height="31" />
+        </mxCell>
+        <mxCell id="E-07" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;strokeColor=#C29A5C;strokeWidth=2.5;endArrow=open;endFill=0;endSize=10;jettySize=auto;orthogonalLoop=1;exitX=1;exitY=0.469;exitDx=0;exitDy=0;entryX=0;entryY=0.818;entryDx=0;entryDy=0;dashed=1;dashPattern=9 7;" edge="1" parent="1" source="C-04" target="C-03">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="625" y="1067" />
+              <mxPoint x="625" y="835" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E-07-label" value="ثبت می‌کند (مشروط)" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#9D753B;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="525" y="942" width="230" height="36" />
+        </mxCell>
+        <mxCell id="E-07-mult-0" value="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#9D753B;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="516" y="1021" width="74" height="31" />
+        </mxCell>
+        <mxCell id="E-07-mult-1" value="0..*" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#9D753B;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;direction=rtl;fillColor=#FAFCFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="698" y="793" width="74" height="31" />
+        </mxCell>
+        <mxCell id="footerline" value="" style="rounded=0;strokeColor=none;fillColor=#E3E9F2;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="105" y="1205" width="1685" height="2" />
+        </mxCell>
+        <mxCell id="legend1" value="● کلاس اصلی   •   ● نیازمند تأیید استقلال   •   ◌ پیشنهادی/اختیاری" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#52657F;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1310" y="1212" width="480" height="45" />
+        </mxCell>
+        <mxCell id="legend2" value="نکته: خطوط خط‌چین و چندگانگی‌های آنها پس از پاسخ گروه قطعی می‌شوند." style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=none;strokeColor=none;fontFamily=Noto Sans Arabic;fontColor=#9B7A43;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;spacing=0;direction=rtl;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="90" y="1212" width="900" height="45" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
