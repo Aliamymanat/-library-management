@@ -12,7 +12,7 @@ CREATE TABLE Book (
 CREATE TABLE BookCopy (
   copy_id   INTEGER PRIMARY KEY,
   book_id   INTEGER NOT NULL REFERENCES Book(book_id),
-  copy_no   INTEGER NOT NULL CHECK (copy_no > 0),
+  copy_no   INTEGER NOT NULL CHECK (typeof(copy_no) = 'integer' AND copy_no > 0),
   is_active INTEGER NOT NULL DEFAULT 1 CHECK (is_active IN (0, 1)),
   UNIQUE (book_id, copy_no)
 );
@@ -27,9 +27,9 @@ CREATE TABLE Loan (
   loan_id     INTEGER PRIMARY KEY,
   student_id  INTEGER NOT NULL REFERENCES Student(student_id),
   copy_id     INTEGER NOT NULL REFERENCES BookCopy(copy_id),
-  loan_date   TEXT NOT NULL CHECK (date(loan_date) IS loan_date),
-  due_date    TEXT NOT NULL CHECK (date(due_date) IS due_date),
-  return_date TEXT CHECK (return_date IS NULL OR date(return_date) IS return_date),
+  loan_date   TEXT NOT NULL CHECK (length(loan_date) = 10 AND date(loan_date, '+0 days') IS loan_date),
+  due_date    TEXT NOT NULL CHECK (length(due_date) = 10 AND date(due_date, '+0 days') IS due_date),
+  return_date TEXT CHECK (return_date IS NULL OR length(return_date) = 10 AND date(return_date, '+0 days') IS return_date),
   CHECK (due_date >= loan_date),
   CHECK (return_date IS NULL OR return_date >= loan_date)
 );
