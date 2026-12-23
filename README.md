@@ -23,3 +23,12 @@
 - [نمودار بسته‌ها](docs/analysis/package-diagram.md)
 - [جدول ردیابی](docs/analysis/sequence-traceability.md)
 - [بازبینی جلسه ششم](docs/session06-review.md)
+
+## جلسه هفتم
+
+- [نمودار کلاس طراحی](docs/analysis/design-class-diagram.md)
+- [نمودار ترتیب بازنگری‌شده](docs/analysis/revised-sequence-uc-09.md)
+- [مسئولیت‌های GRASP](docs/analysis/grasp-responsibilities.md)
+- [قرارداد عملیات](docs/analysis/operation-contracts.md)
+- [تصمیم‌های طراحی](docs/analysis/design-decisions.md)
+- [بازبینی جلسه هفتم](docs/session07-review.md)
