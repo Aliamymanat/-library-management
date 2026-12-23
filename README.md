@@ -13,4 +13,13 @@
 
 ۴. سپهر هاشمی فرهود
 ## مستندات پروژه
+
 - [منشور پروژه](docs/project-charter.md)
+
+## جلسه ششم
+
+- [نمودار ترتیب سیستمی UC-09](docs/analysis/system-sequence-uc-09.md)
+- [تعامل داخلی](docs/analysis/internal-sequence-uc-09.md)
+- [نمودار بسته‌ها](docs/analysis/package-diagram.md)
+- [جدول ردیابی](docs/analysis/sequence-traceability.md)
+- [بازبینی جلسه ششم](docs/session06-review.md)
