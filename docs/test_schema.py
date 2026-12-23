@@ -63,15 +63,25 @@ class SchemaTests(unittest.TestCase):
     def test_return_and_reborrow_preserves_history(self):
         self.db.execute("UPDATE Loan SET return_date='2026-12-21' WHERE loan_id=1 AND return_date IS NULL")
         self.assertEqual(self.free(1), 1)
-        self.loan(copy=1)
+        self.loan(copy=1, start="2026-12-22")
+        self.assertGreaterEqual(
+            self.scalar("SELECT loan_date FROM Loan WHERE copy_id=1 AND return_date IS NULL"),
+            self.scalar("SELECT return_date FROM Loan WHERE loan_id=1"),
+        )
         self.assertEqual(self.free(1), 0)
         self.assertEqual(self.scalar("SELECT count(*) FROM Loan WHERE copy_id=1"), 2)
         self.assertEqual(self.scalar("SELECT return_date FROM Loan WHERE loan_id=1"), "2026-12-21")
 
     def test_distinct_copies(self):
         self.db.execute("UPDATE Loan SET return_date='2026-12-21' WHERE loan_id IN (1,3)")
-        self.loan(copy=1)
-        self.loan(copy=2)
+        self.loan(copy=1, start="2026-12-22")
+        self.loan(copy=2, start="2026-12-22")
+        for previous_id, copy_id in ((1, 1), (3, 2)):
+            with self.subTest(copy=copy_id):
+                self.assertGreaterEqual(
+                    self.scalar("SELECT loan_date FROM Loan WHERE copy_id=? AND return_date IS NULL", (copy_id,)),
+                    self.scalar("SELECT return_date FROM Loan WHERE loan_id=?", (previous_id,)),
+                )
         self.assertEqual(self.free(1), 0)
         self.assertEqual(self.scalar("SELECT count(*) FROM Loan WHERE copy_id IN (1,2) AND return_date IS NULL"), 2)
 
